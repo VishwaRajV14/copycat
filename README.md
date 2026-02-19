@@ -33,6 +33,7 @@ Example:
 ```bash
 echo "hello world" | ./copycat
 ```
+<img width="682" height="65" alt="image" src="https://github.com/user-attachments/assets/2408ba14-2a2b-4114-8c81-8b3457f64535" />
 
 ### 2. Read from One or More Files
 
@@ -41,6 +42,7 @@ Pass filenames as arguments to display their contents:
 ```bash
 ./copycat file1.txt file2.txt
 ```
+<img width="618" height="822" alt="image" src="https://github.com/user-attachments/assets/c64106d2-176a-4aef-8da4-3bb60a08a41f" />
 
 This prints the contents of each file sequentially to stdout.
 
